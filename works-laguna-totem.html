@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <title>Laguna Totem — BETHAN LAURA WOOD</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://jinero.online" crossorigin>
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=clash-display:wght@200;300;400;500;600;700&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=neue-haas-grotesk-display-pro:ital,wght@0,500;0,900;1,900&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=protest-demo&display=swap">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+         <script src="https://kit.fontawesome.com/5a6a9bad34.js" crossorigin="anonymous"></script>
+        <script>
+        $(function(){
+            $(".bar-bt").click(function(){
+                $(".header-right").slideToggle();    
+                $(".overlay-bg").fadeToggle();
+                $("header").toggleClass("menu-open");
+            });
+        });
+        </script>
+        <script>
+        // works에서 사진을 눌러 들어온 경우: 메인 사진은 바로 보이고 나머지는 천천히 나타납니다 (transition.js)
+        try { var t = JSON.parse(sessionStorage.getItem("blw-transition") || "null"); if (t && t.dir === "to-detail") { document.documentElement.classList.add("is-arriving"); sessionStorage.removeItem("blw-transition"); } } catch (e) {}
+        </script>
+    </head>
+
+    <body> 
+         <!--header------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+        <header>
+            <div class="container">
+                <div class="header-small">
+                    <div class="header-left">
+                        <a href="index.html" class="headA"><p><span>BETHAN</span> <span>LAURA WOOD</span></p></a>
+                    </div>
+
+
+                    <button type="button" class="bar-bt">
+                        <span class="fa fa-bars" title="MENU"></span>
+                    </button>
+                </div>
+
+                <nav class="header-right">
+                    <ul>
+                        <li><a href="proposal.html">PROPOSAL</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="works.html">WORKS</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="overlay-bg"></div>
+        
+
+
+
+        <!--contents------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <!-- detail-conA : 메인 사진 + 설명 + 디테일 크롭 3개 -->
+        <section class="detail-conA">
+            <div class="container">
+                <div class="detail-conA-left">
+                    <img src="images/Laguna Totem1.jpg" alt="Laguna Totem">
+                </div>
+
+                <div class="detail-conA-center">
+                    <h2>Laguna Totem</h2>
+                    <dl class="detail-conA-spec">
+                        <dt>Year</dt><dd>2023</dd>
+                        <dt>Category</dt><dd>조명 — 펜던트</dd>
+                        <dt>Materials</dt><dd>핸드블로운 파이렉스 유리, 크라운 미러 전구</dd>
+                        <dt>Made with</dt><dd>Pietro Viero, Pyrex artisan</dd>
+                        <dt>Photo</dt><dd>Nalbadis Professional Photographer</dd>
+                    </dl>
+                    <div class="detail-conA-desc">
+                        <p>라구나 토템은 베네치아의 한 인테리어 프로젝트를 위해 개발한 토템 시리즈의 최신작이다. 높이 1000mm, 폭 240mm의 크기로 제작되었다.</p>
+                        <p>의료·화학 기구에 쓰이는 파이렉스 유리의 투명함과 얇음을 살려, 여러 유리 볼륨을 층층이 끼워 맞춰 가볍고 공기 같은 조명을 만들었다. 구성 요소를 쌓는 방식에 따라 로봇, 로켓, 낯선 수중 생물 같은 공상과학적 형상이 떠오른다.</p>
+                    </div>
+                </div>
+
+                <div class="detail-conA-right">
+                    <div class="detail-conA-crop"><img src="images/Laguna Totem1.jpg" alt="" style="transform-origin: 50% 50%;"></div>
+                    <div class="detail-conA-crop"><img src="images/Laguna Totem1.jpg" alt="" style="transform-origin: 20% 30%;"></div>
+                    <div class="detail-conA-crop"><img src="images/Laguna Totem1.jpg" alt="" style="transform-origin: 80% 70%;"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- detail-conB : 나머지 사진들. 세로 사진 2장은 좌우로, 가로로 넓은 사진은 맨 아래 (+ LIST / HOME 버튼) -->
+        <section class="detail-conB">
+            <div class="detail-conB-bottom">
+                <img src="images/Laguna Totem2.jpg" alt="Laguna Totem">
+                <div class="detail-conB-btn">
+                    <a href="works.html">LIST</a>
+                    <a href="index.html">HOME</a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!--footer------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <footer>
+            <div class="container">
+                <div class="footA">
+                    <div class="footA-left">
+                        <a href="index.html"><p>BETHAN LAURA WOOD</p></a>
+                    </div>
+
+                    <nav class="footA-right">
+                        <ul>
+                            <li><a href="#">INSTAGRAM</a></li>
+                            <li><a href="#">E-MAIL</a></li>
+                            <li><a href="index.html">HOME</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="footB">
+                    <p>©BETHAN LAURA WOOD 2026. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/transition.js"></script>
+        <script src="js/detail.js"></script>
+
+
+    </body>
+
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <title>Ornate Bedhead — BETHAN LAURA WOOD</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://jinero.online" crossorigin>
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=clash-display:wght@200;300;400;500;600;700&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=neue-haas-grotesk-display-pro:ital,wght@0,500;0,900;1,900&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=protest-demo&display=swap">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+         <script src="https://kit.fontawesome.com/5a6a9bad34.js" crossorigin="anonymous"></script>
+        <script>
+        $(function(){
+            $(".bar-bt").click(function(){
+                $(".header-right").slideToggle();    
+                $(".overlay-bg").fadeToggle();
+                $("header").toggleClass("menu-open");
+            });
+        });
+        </script>
+        <script>
+        // works에서 사진을 눌러 들어온 경우: 메인 사진은 바로 보이고 나머지는 천천히 나타납니다 (transition.js)
+        try { var t = JSON.parse(sessionStorage.getItem("blw-transition") || "null"); if (t && t.dir === "to-detail") { document.documentElement.classList.add("is-arriving"); sessionStorage.removeItem("blw-transition"); } } catch (e) {}
+        </script>
+    </head>
+
+    <body> 
+         <!--header------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+        <header>
+            <div class="container">
+                <div class="header-small">
+                    <div class="header-left">
+                        <a href="index.html" class="headA"><p><span>BETHAN</span> <span>LAURA WOOD</span></p></a>
+                    </div>
+
+
+                    <button type="button" class="bar-bt">
+                        <span class="fa fa-bars" title="MENU"></span>
+                    </button>
+                </div>
+
+                <nav class="header-right">
+                    <ul>
+                        <li><a href="proposal.html">PROPOSAL</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="works.html">WORKS</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="overlay-bg"></div>
+        
+
+
+
+        <!--contents------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <!-- detail-conA : 메인 사진 + 설명 + 디테일 크롭 3개 -->
+        <section class="detail-conA">
+            <div class="container">
+                <div class="detail-conA-left">
+                    <img src="images/Bedhead ornate1.jpg" alt="Ornate Bedhead">
+                </div>
+
+                <div class="detail-conA-center">
+                    <h2>Ornate Bedhead</h2>
+                    <dl class="detail-conA-spec">
+                        <dt>Year</dt><dd>2021</dd>
+                        <dt>Category</dt><dd>가구 — 침대 헤드보드</dd>
+                        <dt>Materials</dt><dd>아노다이징 알루미늄, 황동, 스틸</dd>
+                        <dt>Made with</dt><dd>Neal Feay (알루미늄), Nilufar Gallery</dd>
+                        <dt>Photo</dt><dd>Angus Mills</dd>
+                    </dl>
+                    <div class="detail-conA-desc">
+                        <p>오네이트 헤드보드는 장식을 걷어내야 ‘순수한’ 디자인이 된다는 통념을 뒤집어, 패턴에서부터 구조와 형태를 쌓아 올린 작업이다. 구불거리는 곡선 모듈을 맞물려 구조를 만들며, 베네치아의 구리 물고기, 멕시코 아르데코, 일본 사무라이 투구 등이 형태에 녹아 있다.</p>
+                        <p>2021년 닐루파 갤러리 개인전 ‘오네이트’에서 처음 선보였으며, 알렉산더 칼더가 만든 페기 구겐하임의 헤드보드와 휘슬러의 ‘피콕 룸’에서 착안했다. CNC 가공 후 맞춤 아노다이징한 알루미늄을 손으로 조립하고 황동 핀으로 마감해, 집을 위한 현대적 장신구를 만들었다.</p>
+                    </div>
+                </div>
+
+                <div class="detail-conA-right">
+                    <div class="detail-conA-crop"><img src="images/Bedhead ornate1.jpg" alt="" style="transform-origin: 55% 60%;"></div>
+                    <div class="detail-conA-crop"><img src="images/Bedhead ornate1.jpg" alt="" style="transform-origin: 25% 20%;"></div>
+                    <div class="detail-conA-crop"><img src="images/Bedhead ornate1.jpg" alt="" style="transform-origin: 75% 80%;"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- detail-conB : 나머지 사진들. 세로 사진 2장은 좌우로, 가로로 넓은 사진은 맨 아래 (+ LIST / HOME 버튼) -->
+        <section class="detail-conB">
+            <div class="container">
+                <div class="detail-conB-left">
+                    <img src="images/Bedhead ornate2.jpg" alt="Ornate Bedhead">
+                </div>
+                <div class="detail-conB-right">
+                    <img src="images/Bedhead ornate4.jpg" alt="Ornate Bedhead">
+                </div>
+            </div>
+            <div class="detail-conB-bottom">
+                <img src="images/Bedhead ornate3.jpg" alt="Ornate Bedhead">
+                <div class="detail-conB-btn">
+                    <a href="works.html">LIST</a>
+                    <a href="index.html">HOME</a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!--footer------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <footer>
+            <div class="container">
+                <div class="footA">
+                    <div class="footA-left">
+                        <a href="index.html"><p>BETHAN LAURA WOOD</p></a>
+                    </div>
+
+                    <nav class="footA-right">
+                        <ul>
+                            <li><a href="#">INSTAGRAM</a></li>
+                            <li><a href="#">E-MAIL</a></li>
+                            <li><a href="index.html">HOME</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="footB">
+                    <p>©BETHAN LAURA WOOD 2026. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/transition.js"></script>
+        <script src="js/detail.js"></script>
+
+
+    </body>
+
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <title>Jelly Salad Rugs — BETHAN LAURA WOOD</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://jinero.online" crossorigin>
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=clash-display:wght@200;300;400;500;600;700&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=neue-haas-grotesk-display-pro:ital,wght@0,500;0,900;1,900&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=protest-demo&display=swap">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+         <script src="https://kit.fontawesome.com/5a6a9bad34.js" crossorigin="anonymous"></script>
+        <script>
+        $(function(){
+            $(".bar-bt").click(function(){
+                $(".header-right").slideToggle();    
+                $(".overlay-bg").fadeToggle();
+                $("header").toggleClass("menu-open");
+            });
+        });
+        </script>
+        <script>
+        // works에서 사진을 눌러 들어온 경우: 메인 사진은 바로 보이고 나머지는 천천히 나타납니다 (transition.js)
+        try { var t = JSON.parse(sessionStorage.getItem("blw-transition") || "null"); if (t && t.dir === "to-detail") { document.documentElement.classList.add("is-arriving"); sessionStorage.removeItem("blw-transition"); } } catch (e) {}
+        </script>
+    </head>
+
+    <body> 
+         <!--header------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+        <header>
+            <div class="container">
+                <div class="header-small">
+                    <div class="header-left">
+                        <a href="index.html" class="headA"><p><span>BETHAN</span> <span>LAURA WOOD</span></p></a>
+                    </div>
+
+
+                    <button type="button" class="bar-bt">
+                        <span class="fa fa-bars" title="MENU"></span>
+                    </button>
+                </div>
+
+                <nav class="header-right">
+                    <ul>
+                        <li><a href="proposal.html">PROPOSAL</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="works.html">WORKS</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="overlay-bg"></div>
+        
+
+
+
+        <!--contents------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <!-- detail-conA : 메인 사진 + 설명 + 디테일 크롭 3개 -->
+        <section class="detail-conA">
+            <div class="container">
+                <div class="detail-conA-left">
+                    <img src="images/Jelly Salad Rugs1.jpg" alt="Jelly Salad Rugs">
+                </div>
+
+                <div class="detail-conA-center">
+                    <h2>Jelly Salad Rugs</h2>
+                    <dl class="detail-conA-spec">
+                        <dt>Year</dt><dd>2022</dd>
+                        <dt>Category</dt><dd>패턴 &amp; 텍스타일 — 러그</dd>
+                        <dt>Materials</dt><dd>훅 러그 기법, 천 스트립</dd>
+                        <dt>Made with</dt><dd>Christopher Farr</dd>
+                        <dt>Photo</dt><dd>Tom Mannion</dd>
+                    </dl>
+                    <div class="detail-conA-desc">
+                        <p>젤리 샐러드는 크리스토퍼 파와 협업해 2022 런던 디자인 페스티벌에서 선보인 CF 에디션 러그로, 젤리 바다에 떠 있는 추상화된 채소들을 담았다. 천 스트립을 고리로 걸어 만드는 훅 러그 기법으로 높이와 질감을 달리했다.</p>
+                        <p>잘린 천 고리가 썬 양배추를 닮았다는 데서 출발해, 20세기 미국의 ‘젤로 샐러드’ 문화에 주목했다. 올리브, 셀러리, 오이, 애호박, 붉은 파프리카가 젤리 속에 굳은 모습을 표현했으며, 라임 젤리와 레몬 젤리 두 가지 색상으로 제작되었다.</p>
+                    </div>
+                </div>
+
+                <div class="detail-conA-right">
+                    <div class="detail-conA-crop"><img src="images/Jelly Salad Rugs1.jpg" alt="" style="transform-origin: 45% 40%;"></div>
+                    <div class="detail-conA-crop"><img src="images/Jelly Salad Rugs1.jpg" alt="" style="transform-origin: 15% 70%;"></div>
+                    <div class="detail-conA-crop"><img src="images/Jelly Salad Rugs1.jpg" alt="" style="transform-origin: 85% 25%;"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- detail-conB : 나머지 사진들. 세로 사진 2장은 좌우로, 가로로 넓은 사진은 맨 아래 (+ LIST / HOME 버튼) -->
+        <section class="detail-conB">
+            <div class="container">
+                <div class="detail-conB-left">
+                    <img src="images/Jelly Salad Rugs2.jpg" alt="Jelly Salad Rugs">
+                </div>
+                <div class="detail-conB-right">
+                    <img src="images/Jelly Salad Rugs4.jpg" alt="Jelly Salad Rugs">
+                </div>
+            </div>
+            <div class="detail-conB-bottom">
+                <img src="images/Jelly Salad Rugs3.jpg" alt="Jelly Salad Rugs">
+                <div class="detail-conB-btn">
+                    <a href="works.html">LIST</a>
+                    <a href="index.html">HOME</a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!--footer------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <footer>
+            <div class="container">
+                <div class="footA">
+                    <div class="footA-left">
+                        <a href="index.html"><p>BETHAN LAURA WOOD</p></a>
+                    </div>
+
+                    <nav class="footA-right">
+                        <ul>
+                            <li><a href="#">INSTAGRAM</a></li>
+                            <li><a href="#">E-MAIL</a></li>
+                            <li><a href="index.html">HOME</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="footB">
+                    <p>©BETHAN LAURA WOOD 2026. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/transition.js"></script>
+        <script src="js/detail.js"></script>
+
+
+    </body>
+
+</html>

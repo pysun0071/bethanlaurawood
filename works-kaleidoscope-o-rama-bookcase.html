@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <title>Kaleidoscope-o-rama Bookcase — BETHAN LAURA WOOD</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://jinero.online" crossorigin>
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=clash-display:wght@200;300;400;500;600;700&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=neue-haas-grotesk-display-pro:ital,wght@0,500;0,900;1,900&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=protest-demo&display=swap">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+         <script src="https://kit.fontawesome.com/5a6a9bad34.js" crossorigin="anonymous"></script>
+        <script>
+        $(function(){
+            $(".bar-bt").click(function(){
+                $(".header-right").slideToggle();    
+                $(".overlay-bg").fadeToggle();
+                $("header").toggleClass("menu-open");
+            });
+        });
+        </script>
+        <script>
+        // works에서 사진을 눌러 들어온 경우: 메인 사진은 바로 보이고 나머지는 천천히 나타납니다 (transition.js)
+        try { var t = JSON.parse(sessionStorage.getItem("blw-transition") || "null"); if (t && t.dir === "to-detail") { document.documentElement.classList.add("is-arriving"); sessionStorage.removeItem("blw-transition"); } } catch (e) {}
+        </script>
+    </head>
+
+    <body> 
+         <!--header------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+        <header>
+            <div class="container">
+                <div class="header-small">
+                    <div class="header-left">
+                        <a href="index.html" class="headA"><p><span>BETHAN</span> <span>LAURA WOOD</span></p></a>
+                    </div>
+
+
+                    <button type="button" class="bar-bt">
+                        <span class="fa fa-bars" title="MENU"></span>
+                    </button>
+                </div>
+
+                <nav class="header-right">
+                    <ul>
+                        <li><a href="proposal.html">PROPOSAL</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="works.html">WORKS</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="overlay-bg"></div>
+        
+
+
+
+        <!--contents------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <!-- detail-conA : 메인 사진 + 설명 + 디테일 크롭 3개 -->
+        <section class="detail-conA">
+            <div class="container">
+                <div class="detail-conA-left">
+                    <img src="images/kaleidoscope-o-rama Bookcase1.jpg" alt="Kaleidoscope-o-rama Bookcase">
+                </div>
+
+                <div class="detail-conA-center">
+                    <h2>Kaleidoscope-o-rama Bookcase</h2>
+                    <dl class="detail-conA-spec">
+                        <dt>Year</dt><dd>2023</dd>
+                        <dt>Category</dt><dd>가구 — 회전 책장</dd>
+                        <dt>Materials</dt><dd>Alpi 염색 목재 베니어</dd>
+                        <dt>Made with</dt><dd>MECCA x NGV Women in Design Commission 2023, Alpi</dd>
+                        <dt>Photo</dt><dd>Emanuele Tortora, Stefan Giftthaler, Guglielmo Brambilla</dd>
+                    </dl>
+                    <div class="detail-conA-desc">
+                        <p>칼레이도스코프-오-라마 책장은 2023 NGV 트리엔날레에서 선보인 설치 작업의 중심 작품으로, 지식을 얻고 나누는 일의 성별화된 역사를 만화경이라는 렌즈로 바라본다. 여성의 키에 맞춘 회전형 육각 책장에는 최소 50% 이상 여성 관련 도서를 담았다.</p>
+                        <p>사방에서 접근할 수 있는 형태는 남성의 시선에 치우쳐 온 ‘보는 방식’을 360도의 다양한 관점으로 되돌리려는 의도이며, 그 주위로 사람들이 모이도록 이끈다. 표면은 Alpi와 개발한 염색 목재 ‘북 블록’을 겹쳐 다시 자른 베니어로, 블록마다 고유한 결무늬를 지닌다.</p>
+                    </div>
+                </div>
+
+                <div class="detail-conA-right">
+                    <div class="detail-conA-crop"><img src="images/kaleidoscope-o-rama Bookcase1.jpg" alt="" style="transform-origin: 50% 35%;"></div>
+                    <div class="detail-conA-crop"><img src="images/kaleidoscope-o-rama Bookcase1.jpg" alt="" style="transform-origin: 10% 50%;"></div>
+                    <div class="detail-conA-crop"><img src="images/kaleidoscope-o-rama Bookcase1.jpg" alt="" style="transform-origin: 90% 60%;"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- detail-conB : 나머지 사진들. 세로 사진 2장은 좌우로, 가로로 넓은 사진은 맨 아래 (+ LIST / HOME 버튼) -->
+        <section class="detail-conB">
+            <div class="container">
+                <div class="detail-conB-left">
+                    <img src="images/kaleidoscope-o-rama Bookcase3.jpg" alt="Kaleidoscope-o-rama Bookcase">
+                </div>
+                <div class="detail-conB-right">
+                    <img src="images/kaleidoscope-o-rama Bookcase4.jpg" alt="Kaleidoscope-o-rama Bookcase">
+                </div>
+            </div>
+            <div class="detail-conB-bottom">
+                <img src="images/kaleidoscope-o-rama Bookcase2.jpg" alt="Kaleidoscope-o-rama Bookcase">
+                <div class="detail-conB-btn">
+                    <a href="works.html">LIST</a>
+                    <a href="index.html">HOME</a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!--footer------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <footer>
+            <div class="container">
+                <div class="footA">
+                    <div class="footA-left">
+                        <a href="index.html"><p>BETHAN LAURA WOOD</p></a>
+                    </div>
+
+                    <nav class="footA-right">
+                        <ul>
+                            <li><a href="#">INSTAGRAM</a></li>
+                            <li><a href="#">E-MAIL</a></li>
+                            <li><a href="index.html">HOME</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="footB">
+                    <p>©BETHAN LAURA WOOD 2026. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/transition.js"></script>
+        <script src="js/detail.js"></script>
+
+
+    </body>
+
+</html>

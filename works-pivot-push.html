@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <title>Pivot &amp; Push — BETHAN LAURA WOOD</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://jinero.online" crossorigin>
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=clash-display:wght@200;300;400;500;600;700&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=neue-haas-grotesk-display-pro:ital,wght@0,500;0,900;1,900&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=protest-demo&display=swap">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+         <script src="https://kit.fontawesome.com/5a6a9bad34.js" crossorigin="anonymous"></script>
+        <script>
+        $(function(){
+            $(".bar-bt").click(function(){
+                $(".header-right").slideToggle();    
+                $(".overlay-bg").fadeToggle();
+                $("header").toggleClass("menu-open");
+            });
+        });
+        </script>
+        <script>
+        // works에서 사진을 눌러 들어온 경우: 메인 사진은 바로 보이고 나머지는 천천히 나타납니다 (transition.js)
+        try { var t = JSON.parse(sessionStorage.getItem("blw-transition") || "null"); if (t && t.dir === "to-detail") { document.documentElement.classList.add("is-arriving"); sessionStorage.removeItem("blw-transition"); } } catch (e) {}
+        </script>
+    </head>
+
+    <body> 
+         <!--header------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+        <header>
+            <div class="container">
+                <div class="header-small">
+                    <div class="header-left">
+                        <a href="index.html" class="headA"><p><span>BETHAN</span> <span>LAURA WOOD</span></p></a>
+                    </div>
+
+
+                    <button type="button" class="bar-bt">
+                        <span class="fa fa-bars" title="MENU"></span>
+                    </button>
+                </div>
+
+                <nav class="header-right">
+                    <ul>
+                        <li><a href="proposal.html">PROPOSAL</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="works.html">WORKS</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="overlay-bg"></div>
+        
+
+
+
+        <!--contents------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <!-- detail-conA : 메인 사진 + 설명 + 디테일 크롭 3개 -->
+        <section class="detail-conA">
+            <div class="container">
+                <div class="detail-conA-left">
+                    <img src="images/Pivot&amp;push Venice1.jpg" alt="Pivot &amp; Push">
+                </div>
+
+                <div class="detail-conA-center">
+                    <h2>Pivot &amp; Push</h2>
+                    <dl class="detail-conA-spec">
+                        <dt>Year</dt><dd>2010</dd>
+                        <dt>Category</dt><dd>액세서리 — 반지</dd>
+                        <dt>Materials</dt><dd>레이저 커팅 금속</dd>
+                        <dt>Made with</dt><dd>Eugene Lovato, Arduino Zappaterra</dd>
+                    </dl>
+                    <div class="detail-conA-desc">
+                        <p>피벗 &amp; 푸시는 레지던시 ‘AAA Cercasi Nuovo Artigiano’ 기간에 장인들과 협업해 디자인한 반지 컬렉션이다. 비첸차 거리의 건물을 두른 금속 장식에서 영감을 받았다.</p>
+                        <p>레이저 커팅의 단순함을 살려 깔끔한 그래픽 형태와 간단한 구동 장치로 구성했으며, 구조 자체가 장식이 되어 보석이 필요 없다. 반지를 돌리거나(pivot) 밀어(push) 착용 방식을 바꿀 수 있어 착용자와의 상호작용을 이끈다.</p>
+                    </div>
+                </div>
+
+                <div class="detail-conA-right">
+                    <div class="detail-conA-crop"><img src="images/Pivot&amp;push Venice1.jpg" alt="" style="transform-origin: 50% 35%;"></div>
+                    <div class="detail-conA-crop"><img src="images/Pivot&amp;push Venice1.jpg" alt="" style="transform-origin: 10% 50%;"></div>
+                    <div class="detail-conA-crop"><img src="images/Pivot&amp;push Venice1.jpg" alt="" style="transform-origin: 90% 60%;"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- detail-conB : 나머지 사진들. 세로 사진 2장은 좌우로, 가로로 넓은 사진은 맨 아래 (+ LIST / HOME 버튼) -->
+        <section class="detail-conB">
+            <div class="detail-conB-bottom">
+                <img src="images/Pivot&amp;push Venice2.jpg" alt="Pivot &amp; Push">
+                <div class="detail-conB-btn">
+                    <a href="works.html">LIST</a>
+                    <a href="index.html">HOME</a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!--footer------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <footer>
+            <div class="container">
+                <div class="footA">
+                    <div class="footA-left">
+                        <a href="index.html"><p>BETHAN LAURA WOOD</p></a>
+                    </div>
+
+                    <nav class="footA-right">
+                        <ul>
+                            <li><a href="#">INSTAGRAM</a></li>
+                            <li><a href="#">E-MAIL</a></li>
+                            <li><a href="index.html">HOME</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="footB">
+                    <p>©BETHAN LAURA WOOD 2026. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/transition.js"></script>
+        <script src="js/detail.js"></script>
+
+
+    </body>
+
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <title>Hermès – Nature at Full Gallop — BETHAN LAURA WOOD</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://jinero.online" crossorigin>
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=clash-display:wght@200;300;400;500;600;700&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=neue-haas-grotesk-display-pro:ital,wght@0,500;0,900;1,900&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=protest-demo&display=swap">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+         <script src="https://kit.fontawesome.com/5a6a9bad34.js" crossorigin="anonymous"></script>
+        <script>
+        $(function(){
+            $(".bar-bt").click(function(){
+                $(".header-right").slideToggle();    
+                $(".overlay-bg").fadeToggle();
+                $("header").toggleClass("menu-open");
+            });
+        });
+        </script>
+        <script>
+        // works에서 사진을 눌러 들어온 경우: 메인 사진은 바로 보이고 나머지는 천천히 나타납니다 (transition.js)
+        try { var t = JSON.parse(sessionStorage.getItem("blw-transition") || "null"); if (t && t.dir === "to-detail") { document.documentElement.classList.add("is-arriving"); sessionStorage.removeItem("blw-transition"); } } catch (e) {}
+        </script>
+    </head>
+
+    <body> 
+         <!--header------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+        <header>
+            <div class="container">
+                <div class="header-small">
+                    <div class="header-left">
+                        <a href="index.html" class="headA"><p><span>BETHAN</span> <span>LAURA WOOD</span></p></a>
+                    </div>
+
+
+                    <button type="button" class="bar-bt">
+                        <span class="fa fa-bars" title="MENU"></span>
+                    </button>
+                </div>
+
+                <nav class="header-right">
+                    <ul>
+                        <li><a href="proposal.html">PROPOSAL</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="works.html">WORKS</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="overlay-bg"></div>
+        
+
+
+
+        <!--contents------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <!-- detail-conA : 메인 사진 + 설명 + 디테일 크롭 3개 -->
+        <section class="detail-conA">
+            <div class="container">
+                <div class="detail-conA-left">
+                    <img src="images/Hermes Nature at Full Gallop1.jpg" alt="Hermès – Nature at Full Gallop">
+                </div>
+
+                <div class="detail-conA-center">
+                    <h2>Hermès – Nature at Full Gallop</h2>
+                    <dl class="detail-conA-spec">
+                        <dt>Year</dt><dd>2016</dd>
+                        <dt>Category</dt><dd>공간 연출 — 쇼윈도</dd>
+                        <dt>Materials</dt><dd>손염색 산호 오브제</dd>
+                        <dt>Made with</dt><dd>Hermès</dd>
+                        <dt>Photo</dt><dd>Angus Mills</dd>
+                    </dl>
+                    <div class="detail-conA-desc">
+                        <p>네이처 앳 풀 갤럽은 에르메스 제네바·취리히 플래그십 스토어의 쇼윈도 연출로, 손으로 염색한 산호가 일렁이는 바닷속 정원을 만들었다. 늦여름 햇빛이 들면 수중 세계가 살아나 밝은 그림자를 쏟아낸다.</p>
+                        <p>신발 물고기가 헤엄치고, 핸드백 물고기는 커다란 가죽 상어를 피해 숨는다. 시계 눈을 가진 나무 물고기와 스카프 해파리가 빛나는 산호 사이를 떠다니며 에르메스 제품을 보여 준다.</p>
+                    </div>
+                </div>
+
+                <div class="detail-conA-right">
+                    <div class="detail-conA-crop"><img src="images/Hermes Nature at Full Gallop1.jpg" alt="" style="transform-origin: 50% 50%;"></div>
+                    <div class="detail-conA-crop"><img src="images/Hermes Nature at Full Gallop1.jpg" alt="" style="transform-origin: 20% 30%;"></div>
+                    <div class="detail-conA-crop"><img src="images/Hermes Nature at Full Gallop1.jpg" alt="" style="transform-origin: 80% 70%;"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- detail-conB : 나머지 사진들. 세로 사진 2장은 좌우로, 가로로 넓은 사진은 맨 아래 (+ LIST / HOME 버튼) -->
+        <section class="detail-conB">
+            <div class="container">
+                <div class="detail-conB-left">
+                    <img src="images/Hermes Nature at Full Gallop3.jpg" alt="Hermès – Nature at Full Gallop">
+                </div>
+                <div class="detail-conB-right">
+                    <img src="images/Hermes Nature at Full Gallop4.jpg" alt="Hermès – Nature at Full Gallop">
+                </div>
+            </div>
+            <div class="detail-conB-bottom">
+                <img src="images/Hermes Nature at Full Gallop2.jpg" alt="Hermès – Nature at Full Gallop">
+                <div class="detail-conB-btn">
+                    <a href="works.html">LIST</a>
+                    <a href="index.html">HOME</a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!--footer------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <footer>
+            <div class="container">
+                <div class="footA">
+                    <div class="footA-left">
+                        <a href="index.html"><p>BETHAN LAURA WOOD</p></a>
+                    </div>
+
+                    <nav class="footA-right">
+                        <ul>
+                            <li><a href="#">INSTAGRAM</a></li>
+                            <li><a href="#">E-MAIL</a></li>
+                            <li><a href="index.html">HOME</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="footB">
+                    <p>©BETHAN LAURA WOOD 2026. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/transition.js"></script>
+        <script src="js/detail.js"></script>
+
+
+    </body>
+
+</html>

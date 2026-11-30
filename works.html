@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <title>BETHAN LAURA WOOD</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://jinero.online" crossorigin>
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=clash-display:wght@200;300;400;500;600;700&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=neue-haas-grotesk-display-pro:ital,wght@0,500;0,900;1,900&display=swap">
+        <link rel="stylesheet" href="https://jinero.online/api/v1/fonts/css?family=protest-demo&display=swap">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+         <script src="https://kit.fontawesome.com/5a6a9bad34.js" crossorigin="anonymous"></script>
+        <script>
+        $(function(){
+            $(".bar-bt").click(function(){
+                $(".header-right").slideToggle();    
+                $(".overlay-bg").fadeToggle();
+                $("header").toggleClass("menu-open");
+            });
+        });
+        </script>
+        <script>
+        // 상세페이지에서 LIST로 돌아오는 중이면, 효과가 시작될 때까지 화면을 가려 둡니다 (transition.js)
+        try { var t = JSON.parse(sessionStorage.getItem("blw-transition") || "null"); if (t && t.dir === "to-works") document.documentElement.classList.add("is-returning"); } catch (e) {}
+        </script>
+    </head>
+
+    <body> 
+         <!--header------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+        <header>
+            <div class="container">
+                <div class="header-small">
+                    <div class="header-left">
+                        <a href="index.html" class="headA"><p><span>BETHAN</span> <span>LAURA WOOD</span></p></a>
+                    </div>
+
+
+                    <button type="button" class="bar-bt">
+                        <span class="fa fa-bars" title="MENU"></span>
+                    </button>
+                </div>
+
+                <nav class="header-right">
+                    <ul>
+                        <li><a href="proposal.html">PROPOSAL</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="works.html">WORKS</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="overlay-bg"></div>
+        
+
+
+
+        <!--contents------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <!-- works-conA : 분류 정렬 버튼 (PC 오른쪽 위 / 모바일 옆으로 넘기는 한 줄) -->
+        <section class="works-conA">
+            <div class="works-conA-sort">
+                <button type="button" class="is-active" data-filter="all">All</button>
+                <button type="button" data-filter="furniture">Furniture</button>
+                <button type="button" data-filter="lighting">Lighting</button>
+                <button type="button" data-filter="textile">Pattern &amp; Textile</button>
+                <button type="button" data-filter="installation">Installation</button>
+                <button type="button" data-filter="accessories">Accessories</button>
+                <button type="button" data-filter="smallwares">Smallwares</button>
+                <button type="button" data-filter="scenography">Scenography</button>
+            </div>
+        </section>
+
+
+        <!-- works-conB : 왼쪽 사진 격자 + 오른쪽 작품 목록 (모바일은 사진 격자만) -->
+        <section class="works-conB">
+            <div class="container">
+                <div class="works-conB-left">
+                    <div class="works-conB-item" data-category="lighting" data-index="0" data-href="works-kataginu-lights.html">
+                        <img src="images/Kataginu lights1.jpg" alt="Kataginu Lights">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Kataginu Lights</p>
+                            <span>Category</span><p>Lighting</p>
+                            <span>Year</span><p>2026</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="furniture" data-index="1" data-href="works-toro-beetle-armchair.html">
+                        <img src="images/Toro Beetle armchairs1.jpg" alt="Toro Beetle Armchair">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Toro Beetle Armchair</p>
+                            <span>Category</span><p>Furniture</p>
+                            <span>Year</span><p>2026</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="furniture" data-index="2" data-href="works-ornate-bedside-table.html">
+                        <img src="images/ornate Bedside table ornate1.jpg" alt="Ornate Bedside Table">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Ornate Bedside Table</p>
+                            <span>Category</span><p>Furniture</p>
+                            <span>Year</span><p>2026</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="smallwares" data-index="3" data-href="works-mille-fleurs-candle-holders.html">
+                        <img src="images/Candle Holder Baccarat1.jpg" alt="Mille Fleurs Candle Holders">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Mille Fleurs Candle Holders</p>
+                            <span>Category</span><p>Smallwares</p>
+                            <span>Year</span><p>2026</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="textile" data-index="4" data-href="works-city-rhythm.html">
+                        <img src="images/City Rhythm Byredo1.jpg" alt="City Rhythm">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>City Rhythm</p>
+                            <span>Category</span><p>Pattern &amp; Textile</p>
+                            <span>Year</span><p>2025</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="installation" data-index="5" data-href="works-mosaico-bokashi-landscape.html">
+                        <img src="images/Mosaico Bokashi Landscape1.jpg" alt="Mosaico Bokashi Landscape">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Mosaico Bokashi Landscape</p>
+                            <span>Category</span><p>Installation</p>
+                            <span>Year</span><p>2025</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="smallwares" data-index="6" data-href="works-hooptical-mirrors.html">
+                        <img src="images/Hooptical mirrors Cassina1.jpg" alt="Hooptical Mirrors">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Hooptical Mirrors</p>
+                            <span>Category</span><p>Smallwares</p>
+                            <span>Year</span><p>2025</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="furniture" data-index="7" data-href="works-kaleidoscope-o-rama-bookcase.html">
+                        <img src="images/kaleidoscope-o-rama Bookcase1.jpg" alt="Kaleidoscope-o-rama Bookcase">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Kaleidoscope-o-rama Bookcase</p>
+                            <span>Category</span><p>Furniture</p>
+                            <span>Year</span><p>2023</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="lighting" data-index="8" data-href="works-laguna-totem.html">
+                        <img src="images/Laguna Totem1.jpg" alt="Laguna Totem">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Laguna Totem</p>
+                            <span>Category</span><p>Lighting</p>
+                            <span>Year</span><p>2023</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="textile" data-index="9" data-href="works-guadalupe-rugs.html">
+                        <img src="images/Guadalupe Rugs1.jpg" alt="Guadalupe Rugs">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Guadalupe Rugs</p>
+                            <span>Category</span><p>Pattern &amp; Textile</p>
+                            <span>Year</span><p>2023</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="textile" data-index="10" data-href="works-endless-meisen.html">
+                        <img src="images/Endless Meisen1.jpg" alt="Endless Meisen">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Endless Meisen</p>
+                            <span>Category</span><p>Pattern &amp; Textile</p>
+                            <span>Year</span><p>2022</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="smallwares" data-index="11" data-href="works-disco-gourds.html">
+                        <img src="images/Disco Gourds1.jpg" alt="Disco Gourds">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Disco Gourds</p>
+                            <span>Category</span><p>Smallwares</p>
+                            <span>Year</span><p>2022</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="smallwares" data-index="12" data-href="works-tomato-salad.html">
+                        <img src="images/Tomato Salad Aperitivo Family1.jpg" alt="Tomato Salad">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Tomato Salad</p>
+                            <span>Category</span><p>Smallwares</p>
+                            <span>Year</span><p>2022</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="textile" data-index="13" data-href="works-jelly-salad-rugs.html">
+                        <img src="images/Jelly Salad Rugs1.jpg" alt="Jelly Salad Rugs">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Jelly Salad Rugs</p>
+                            <span>Category</span><p>Pattern &amp; Textile</p>
+                            <span>Year</span><p>2022</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="furniture" data-index="14" data-href="works-ornate-bedhead.html">
+                        <img src="images/Bedhead ornate1.jpg" alt="Ornate Bedhead">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Ornate Bedhead</p>
+                            <span>Category</span><p>Furniture</p>
+                            <span>Year</span><p>2021</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="lighting" data-index="15" data-href="works-ornate-wall-sconces.html">
+                        <img src="images/wall Sconces ornate1.jpg" alt="Ornate Wall Sconces">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Ornate Wall Sconces</p>
+                            <span>Category</span><p>Lighting</p>
+                            <span>Year</span><p>2021</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="installation" data-index="16" data-href="works-flower-folly.html">
+                        <img src="images/Flower Folly1.jpg" alt="Flower Folly">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Flower Folly</p>
+                            <span>Category</span><p>Installation</p>
+                            <span>Year</span><p>2021</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="furniture" data-index="17" data-href="works-meisen-tall-cabinet.html">
+                        <img src="images/Meisen Tall Cabinet1.jpg" alt="Meisen Tall Cabinet">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Meisen Tall Cabinet</p>
+                            <span>Category</span><p>Furniture</p>
+                            <span>Year</span><p>2021</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="lighting" data-index="18" data-href="works-bon-bon-chandelier.html">
+                        <img src="images/Bon Bon Chandelier1.jpg" alt="Bon Bon Chandelier">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Bon Bon Chandelier</p>
+                            <span>Category</span><p>Lighting</p>
+                            <span>Year</span><p>2021</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="lighting" data-index="19" data-href="works-criss-cross-kite.html">
+                        <img src="images/Criss Cross Kite1.jpg" alt="Criss Cross Kite">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Criss Cross Kite</p>
+                            <span>Category</span><p>Lighting</p>
+                            <span>Year</span><p>2019</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="lighting" data-index="20" data-href="works-wisteria-branches.html">
+                        <img src="images/Branches1.jpg" alt="Wisteria Branches">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Wisteria Branches</p>
+                            <span>Category</span><p>Lighting</p>
+                            <span>Year</span><p>2019</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="installation" data-index="21" data-href="works-epidemic-jukebox.html">
+                        <img src="images/Epidemic Jukebox1.jpg" alt="Epidemic Jukebox">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Epidemic Jukebox</p>
+                            <span>Category</span><p>Installation</p>
+                            <span>Year</span><p>2019</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="textile" data-index="22" data-href="works-super-fake-rugs.html">
+                        <img src="images/Super Fake1.jpg" alt="Super Fake Rugs">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Super Fake Rugs</p>
+                            <span>Category</span><p>Pattern &amp; Textile</p>
+                            <span>Year</span><p>2018</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="installation" data-index="23" data-href="works-hypernature.html">
+                        <img src="images/Hyper nature1.jpg" alt="HyperNature">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>HyperNature</p>
+                            <span>Category</span><p>Installation</p>
+                            <span>Year</span><p>2018</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="accessories" data-index="24" data-href="works-valextra-toothpaste.html">
+                        <img src="images/Valextra-Toothpaste1.jpg" alt="Valextra Toothpaste">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Valextra Toothpaste</p>
+                            <span>Category</span><p>Accessories</p>
+                            <span>Year</span><p>2018</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="lighting" data-index="25" data-href="works-sputnik-floor-lamps.html">
+                        <img src="images/Sputnik Floor Lamps1.jpg" alt="Sputnik Floor Lamps">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Sputnik Floor Lamps</p>
+                            <span>Category</span><p>Lighting</p>
+                            <span>Year</span><p>2017</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="installation" data-index="26" data-href="works-after-party-sweet-dreams.html">
+                        <img src="images/After Party Sweet Dreams1.jpg" alt="After Party – Sweet Dreams">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>After Party – Sweet Dreams</p>
+                            <span>Category</span><p>Installation</p>
+                            <span>Year</span><p>2017</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="smallwares" data-index="27" data-href="works-guadalupe-vase.html">
+                        <img src="images/Guadalupe Vase1.jpg" alt="Guadalupe Vase">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Guadalupe Vase</p>
+                            <span>Category</span><p>Smallwares</p>
+                            <span>Year</span><p>2016</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="scenography" data-index="28" data-href="works-hermes-nature-at-full-gallop.html">
+                        <img src="images/Hermes Nature at Full Gallop1.jpg" alt="Hermès – Nature at Full Gallop">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Hermès – Nature at Full Gallop</p>
+                            <span>Category</span><p>Scenography</p>
+                            <span>Year</span><p>2016</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="installation" data-index="29" data-href="works-canape.html">
+                        <img src="images/Canape1.jpg" alt="Canapé">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Canapé</p>
+                            <span>Category</span><p>Installation</p>
+                            <span>Year</span><p>2015</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="lighting" data-index="30" data-href="works-temple-wall-sconces.html">
+                        <img src="images/wall Sconces1.jpg" alt="Temple Wall Sconces">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Temple Wall Sconces</p>
+                            <span>Category</span><p>Lighting</p>
+                            <span>Year</span><p>2015</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="scenography" data-index="31" data-href="works-the-fruits-of-labour.html">
+                        <img src="images/The Fruits of Labour1.jpg" alt="The Fruits of Labour">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>The Fruits of Labour</p>
+                            <span>Category</span><p>Scenography</p>
+                            <span>Year</span><p>2014</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="furniture" data-index="32" data-href="works-guadalupe-daybed.html">
+                        <img src="images/Guadalupe Daybed1.jpg" alt="Guadalupe Daybed">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Guadalupe Daybed</p>
+                            <span>Category</span><p>Furniture</p>
+                            <span>Year</span><p>2014</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="scenography" data-index="33" data-href="works-hermes-christmas.html">
+                        <img src="images/Hermes Christmas1.jpg" alt="Hermès – Christmas">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Hermès – Christmas</p>
+                            <span>Category</span><p>Scenography</p>
+                            <span>Year</span><p>2014</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="furniture" data-index="34" data-href="works-moon-rock-low-tables.html">
+                        <img src="images/Moon Rock Low Tables1.jpg" alt="Moon Rock Low Tables">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Moon Rock Low Tables</p>
+                            <span>Category</span><p>Furniture</p>
+                            <span>Year</span><p>2011</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="lighting" data-index="35" data-href="works-totem.html">
+                        <img src="images/Totem1.jpg" alt="Totem">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Totem</p>
+                            <span>Category</span><p>Lighting</p>
+                            <span>Year</span><p>2011</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="accessories" data-index="36" data-href="works-particle-jewellery.html">
+                        <img src="images/Particle Jewellery1.jpg" alt="Particle Jewellery">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Particle Jewellery</p>
+                            <span>Category</span><p>Accessories</p>
+                            <span>Year</span><p>2011</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="furniture" data-index="37" data-href="works-particle-stack.html">
+                        <img src="images/Particle stack1.jpg" alt="Particle Stack">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Particle Stack</p>
+                            <span>Category</span><p>Furniture</p>
+                            <span>Year</span><p>2010</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="textile" data-index="38" data-href="works-seamless.html">
+                        <img src="images/Seamless Venice1.jpg" alt="Seamless">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Seamless</p>
+                            <span>Category</span><p>Pattern &amp; Textile</p>
+                            <span>Year</span><p>2010</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="accessories" data-index="39" data-href="works-pivot-push.html">
+                        <img src="images/Pivot&amp;push Venice1.jpg" alt="Pivot &amp; Push">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Pivot &amp; Push</p>
+                            <span>Category</span><p>Accessories</p>
+                            <span>Year</span><p>2010</p>
+                        </div>
+                    </div>
+                    <div class="works-conB-item" data-category="accessories" data-index="40" data-href="works-soft-rock-scarves.html">
+                        <img src="images/Soft Rock Scarves1.jpg" alt="Soft Rock Scarves">
+                        <div class="works-conB-info">
+                            <span>Title</span><p>Soft Rock Scarves</p>
+                            <span>Category</span><p>Accessories</p>
+                            <span>Year</span><p>2009</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="works-conB-right">
+                    <ul>
+                        <li data-category="lighting" data-index="0" data-href="works-kataginu-lights.html">
+                            <h3>Kataginu Lights</h3>
+                            <span class="works-conB-meta">Lighting ↗ 2026</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="furniture" data-index="1" data-href="works-toro-beetle-armchair.html">
+                            <h3>Toro Beetle Armchair</h3>
+                            <span class="works-conB-meta">Furniture ↗ 2026</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="furniture" data-index="2" data-href="works-ornate-bedside-table.html">
+                            <h3>Ornate Bedside Table</h3>
+                            <span class="works-conB-meta">Furniture ↗ 2026</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="smallwares" data-index="3" data-href="works-mille-fleurs-candle-holders.html">
+                            <h3>Mille Fleurs Candle Holders</h3>
+                            <span class="works-conB-meta">Smallwares ↗ 2026</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="textile" data-index="4" data-href="works-city-rhythm.html">
+                            <h3>City Rhythm</h3>
+                            <span class="works-conB-meta">Pattern &amp; Textile ↗ 2025</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="installation" data-index="5" data-href="works-mosaico-bokashi-landscape.html">
+                            <h3>Mosaico Bokashi Landscape</h3>
+                            <span class="works-conB-meta">Installation ↗ 2025</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="smallwares" data-index="6" data-href="works-hooptical-mirrors.html">
+                            <h3>Hooptical Mirrors</h3>
+                            <span class="works-conB-meta">Smallwares ↗ 2025</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="furniture" data-index="7" data-href="works-kaleidoscope-o-rama-bookcase.html">
+                            <h3>Kaleidoscope-o-rama Bookcase</h3>
+                            <span class="works-conB-meta">Furniture ↗ 2023</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="lighting" data-index="8" data-href="works-laguna-totem.html">
+                            <h3>Laguna Totem</h3>
+                            <span class="works-conB-meta">Lighting ↗ 2023</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="textile" data-index="9" data-href="works-guadalupe-rugs.html">
+                            <h3>Guadalupe Rugs</h3>
+                            <span class="works-conB-meta">Pattern &amp; Textile ↗ 2023</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="textile" data-index="10" data-href="works-endless-meisen.html">
+                            <h3>Endless Meisen</h3>
+                            <span class="works-conB-meta">Pattern &amp; Textile ↗ 2022</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="smallwares" data-index="11" data-href="works-disco-gourds.html">
+                            <h3>Disco Gourds</h3>
+                            <span class="works-conB-meta">Smallwares ↗ 2022</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="smallwares" data-index="12" data-href="works-tomato-salad.html">
+                            <h3>Tomato Salad</h3>
+                            <span class="works-conB-meta">Smallwares ↗ 2022</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="textile" data-index="13" data-href="works-jelly-salad-rugs.html">
+                            <h3>Jelly Salad Rugs</h3>
+                            <span class="works-conB-meta">Pattern &amp; Textile ↗ 2022</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="furniture" data-index="14" data-href="works-ornate-bedhead.html">
+                            <h3>Ornate Bedhead</h3>
+                            <span class="works-conB-meta">Furniture ↗ 2021</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="lighting" data-index="15" data-href="works-ornate-wall-sconces.html">
+                            <h3>Ornate Wall Sconces</h3>
+                            <span class="works-conB-meta">Lighting ↗ 2021</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="installation" data-index="16" data-href="works-flower-folly.html">
+                            <h3>Flower Folly</h3>
+                            <span class="works-conB-meta">Installation ↗ 2021</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="furniture" data-index="17" data-href="works-meisen-tall-cabinet.html">
+                            <h3>Meisen Tall Cabinet</h3>
+                            <span class="works-conB-meta">Furniture ↗ 2021</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="lighting" data-index="18" data-href="works-bon-bon-chandelier.html">
+                            <h3>Bon Bon Chandelier</h3>
+                            <span class="works-conB-meta">Lighting ↗ 2021</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="lighting" data-index="19" data-href="works-criss-cross-kite.html">
+                            <h3>Criss Cross Kite</h3>
+                            <span class="works-conB-meta">Lighting ↗ 2019</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="lighting" data-index="20" data-href="works-wisteria-branches.html">
+                            <h3>Wisteria Branches</h3>
+                            <span class="works-conB-meta">Lighting ↗ 2019</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="installation" data-index="21" data-href="works-epidemic-jukebox.html">
+                            <h3>Epidemic Jukebox</h3>
+                            <span class="works-conB-meta">Installation ↗ 2019</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="textile" data-index="22" data-href="works-super-fake-rugs.html">
+                            <h3>Super Fake Rugs</h3>
+                            <span class="works-conB-meta">Pattern &amp; Textile ↗ 2018</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="installation" data-index="23" data-href="works-hypernature.html">
+                            <h3>HyperNature</h3>
+                            <span class="works-conB-meta">Installation ↗ 2018</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="accessories" data-index="24" data-href="works-valextra-toothpaste.html">
+                            <h3>Valextra Toothpaste</h3>
+                            <span class="works-conB-meta">Accessories ↗ 2018</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="lighting" data-index="25" data-href="works-sputnik-floor-lamps.html">
+                            <h3>Sputnik Floor Lamps</h3>
+                            <span class="works-conB-meta">Lighting ↗ 2017</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="installation" data-index="26" data-href="works-after-party-sweet-dreams.html">
+                            <h3>After Party – Sweet Dreams</h3>
+                            <span class="works-conB-meta">Installation ↗ 2017</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="smallwares" data-index="27" data-href="works-guadalupe-vase.html">
+                            <h3>Guadalupe Vase</h3>
+                            <span class="works-conB-meta">Smallwares ↗ 2016</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="scenography" data-index="28" data-href="works-hermes-nature-at-full-gallop.html">
+                            <h3>Hermès – Nature at Full Gallop</h3>
+                            <span class="works-conB-meta">Scenography ↗ 2016</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="installation" data-index="29" data-href="works-canape.html">
+                            <h3>Canapé</h3>
+                            <span class="works-conB-meta">Installation ↗ 2015</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="lighting" data-index="30" data-href="works-temple-wall-sconces.html">
+                            <h3>Temple Wall Sconces</h3>
+                            <span class="works-conB-meta">Lighting ↗ 2015</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="scenography" data-index="31" data-href="works-the-fruits-of-labour.html">
+                            <h3>The Fruits of Labour</h3>
+                            <span class="works-conB-meta">Scenography ↗ 2014</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="furniture" data-index="32" data-href="works-guadalupe-daybed.html">
+                            <h3>Guadalupe Daybed</h3>
+                            <span class="works-conB-meta">Furniture ↗ 2014</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="scenography" data-index="33" data-href="works-hermes-christmas.html">
+                            <h3>Hermès – Christmas</h3>
+                            <span class="works-conB-meta">Scenography ↗ 2014</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="furniture" data-index="34" data-href="works-moon-rock-low-tables.html">
+                            <h3>Moon Rock Low Tables</h3>
+                            <span class="works-conB-meta">Furniture ↗ 2011</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="lighting" data-index="35" data-href="works-totem.html">
+                            <h3>Totem</h3>
+                            <span class="works-conB-meta">Lighting ↗ 2011</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="accessories" data-index="36" data-href="works-particle-jewellery.html">
+                            <h3>Particle Jewellery</h3>
+                            <span class="works-conB-meta">Accessories ↗ 2011</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="furniture" data-index="37" data-href="works-particle-stack.html">
+                            <h3>Particle Stack</h3>
+                            <span class="works-conB-meta">Furniture ↗ 2010</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="textile" data-index="38" data-href="works-seamless.html">
+                            <h3>Seamless</h3>
+                            <span class="works-conB-meta">Pattern &amp; Textile ↗ 2010</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="accessories" data-index="39" data-href="works-pivot-push.html">
+                            <h3>Pivot &amp; Push</h3>
+                            <span class="works-conB-meta">Accessories ↗ 2010</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                        <li data-category="accessories" data-index="40" data-href="works-soft-rock-scarves.html">
+                            <h3>Soft Rock Scarves</h3>
+                            <span class="works-conB-meta">Accessories ↗ 2009</span>
+                            <span class="works-conB-arrow" aria-hidden="true">↗</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <!--footer------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -->
+
+        <footer>
+            <div class="container">
+                <div class="footA">
+                    <div class="footA-left">
+                        <a href="index.html"><p>BETHAN LAURA WOOD</p></a>
+                    </div>
+
+                    <nav class="footA-right">
+                        <ul>
+                            <li><a href="#">INSTAGRAM</a></li>
+                            <li><a href="#">E-MAIL</a></li>
+                            <li><a href="index.html">HOME</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="footB">
+                    <p>©BETHAN LAURA WOOD 2026. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/transition.js"></script>
+        <script src="js/works.js"></script>
+
+    </body>
+
+</html>
