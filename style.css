@@ -13,7 +13,7 @@
 	--mono8:#f6f6f6;
     --large-width: 1000px;
     --middle-width: 800px;
-    --lt-header-height: 98.98px;
+    --lt-header-height: 91px; /* 헤더 로고 1.6rem 기준 */
     --lt-hero-scale: 1.05;
 }
 
@@ -86,9 +86,10 @@ header.menu-open .container {
 }
 
 .header-left p{
-	font-family: 'Clash Display', sans-serif;
-	font-size: 2rem;
-	font-weight: 500;
+	font-family: 'Protest Demo', sans-serif; /* 푸터 로고와 같은 폰트 */
+	font-size: 1.6rem;
+	font-weight: 400;
+	line-height: 1.2; /* 이 폰트는 기본 줄 높이가 커서 헤더 높이(약 99px)를 유지하도록 맞춤 */
 	text-decoration: none;
 	color: var(--mono1);
 	margin: 0;
@@ -98,7 +99,6 @@ header.menu-open .container {
 .header-left a{
 	text-decoration: none;
 }
-
 
 
 /*네비게이션*/
@@ -147,7 +147,7 @@ header.menu-open .container {
 	}
 
 	.header-left p {
-		font-size: 1.25rem;     
+		font-size: 1.1rem;
 		line-height: 1.1;    
 	}
 
@@ -568,14 +568,23 @@ footer .container {
 
 
 
-/* about __________________________________________________________________________________________________________________________________________________ */
+/* about __________________________________________________________________________________________________________________________________________________
+   작품이 주인공인 사이트에서 한 발 물러선 "작가 정보 페이지" (도록형)
+   - 흰 바탕 · 작은 글씨 · 얇은 선, 사진은 2장만, 애니메이션 없음
+   - 좌우 여백 30px / 세로 간격은 아래쪽만 (0.5 · 1 · 2 · 4rem, PC 3 · 6rem)
+*/
 .about-conA,
 .about-conB,
 .about-conC,
 .about-conD,
 .about-conE,
-.about-conF {
+.about-conF,
+.about-conG {
     margin-bottom: 4rem;
+    padding: 0 30px;
+    color: var(--mono1);
+    font-family: 'Neue Haas Grotesk Display Pro', 'Pretendard Variable', Pretendard, sans-serif;
+    word-break: keep-all;
 }
 
 @media (min-width: 768px) {
@@ -584,292 +593,226 @@ footer .container {
     .about-conC,
     .about-conD,
     .about-conE,
-    .about-conF {
+    .about-conF,
+    .about-conG {
         margin-bottom: 6rem;
     }
 }
 
-/* 콜라주(conB) / 연혁(conC) / 브랜드(conD) 뒤는 더 넓게 띄움 */
-.about-conB,
-.about-conC,
-.about-conD {
-    margin-bottom: 6rem;
-}
-
-@media (min-width: 768px) {
-    .about-conB,
-    .about-conC,
-    .about-conD {
-        margin-bottom: 10rem;
-    }
-}
-
-/* 섹션 라벨: (History), + (Brands I've worked with) 가 함께 씀 */
+/* 섹션 라벨: (About) (Approach) (History) (Selected Collaborations) 가 함께 씀 */
 .about-label {
     display: block;
     margin-bottom: 1rem;
     font-family: 'Neue Haas Grotesk Display Pro', sans-serif;
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 500;
     color: var(--mono6);
 }
 
-/* about-conA _________________________________________________________*/
-/* 히어로 이미지(about1): 사진 비율 그대로, 화면 폭 가득 */
+
+/* about-conA (인트로 한 문장) _________________________________________________________*/
 .about-conA {
-    position: relative;
+    padding-top: 2rem;
 }
 
-.about-conA-video {
-    display: block;
+.about-conA h2 {
+    max-width: 900px;
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.45;
+    letter-spacing: -0.02em;
 }
 
-.about-conA-video img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-/* PC: 헤더 아래 한 화면에 딱 맞게 (넘치는 위아래만 살짝 잘림, 가운데 기준)
-   --header-h 는 js/about.js 가 실제 헤더 높이를 재서 넣어 줌 */
 @media (min-width: 768px) {
-    .about-conA-video img {
-        height: calc(100vh - var(--header-h, 108px));
-        object-fit: cover;
-        object-position: center;
+    .about-conA {
+        padding-top: 3rem;
+    }
+
+    .about-conA h2 {
+        font-size: 2rem;
     }
 }
 
-/*CLICK TO MOVE */
-.about-conA-cursor {
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 50;
-    padding: 0.6em 1.1em;
-    background-color: var(--mono2);
-    color: #fff;
-    font-family: 'Neue Haas Grotesk Display Pro', sans-serif;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    white-space: nowrap;
-    pointer-events: none;
-    opacity: 0;
-    transform: translate(-50%, -50%) scale(0.6);
-    transition: opacity 0.25s ease, transform 0.25s ease;
+
+/* about-conB (인물 사진 + 소개 글) _______________________________________________________________*/
+.about-conB-left {
+    margin-bottom: 2rem;
 }
 
-.about-conA.is-hover .about-conA-cursor {
-    opacity: 1;
-    transform: translate(-50%, -50%) scale(1);
-}
-
-
-/* about-conB _______________________________________________________________*/
-.about-conB .container {
-    display: flex;
-    justify-content: flex-end;
-    align-items: stretch;
-    gap: 2%;
-    padding: 0 30px;
-}
-
-.about-conB img {
+.about-conB-left img {
     display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
     object-fit: cover;
 }
 
-.about-conB-left {
-    width: 54%;
+.about-conB-right p {
+    margin: 0 0 1rem;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.75;
+    color: var(--mono3);
 }
 
-.about-conB-left img:first-child {
-    width: 100%;
-    aspect-ratio: 3 / 2;
-    margin-bottom: 2.6%;
-}
-
-.about-conB-left img:last-child {
-    width: 73%;
-    aspect-ratio: 3 / 2;
-    margin-left: auto;
-}
-
-.about-conB-right {
-    width: 44%;
-}
-
-.about-conB-right img {
-    width: 100%;
-    height: 100%;
+.about-conB-right p:last-child {
+    margin-bottom: 0;
 }
 
 @media (min-width: 768px) {
     .about-conB .container {
-        align-items: center;
+        display: flex;
+        align-items: flex-start;
+        gap: 3rem;
     }
 
     .about-conB-left {
-        width: 38.5%;
+        width: 30%;
+        margin-bottom: 0;
     }
 
     .about-conB-right {
-        width: 23%;
+        flex: 1;
+        max-width: 640px;
     }
 
-    .about-conB-right img {
-        height: auto;
-        aspect-ratio: 2 / 3;
+    .about-conB-right p {
+        font-size: 16px;
     }
 }
 
 
-/* about-conC __________________________________________________________________________*/
-.about-conC {
-    padding: 0 30px;
-    color: var(--mono1);
-    font-family: 'Neue Haas Grotesk Display Pro', 'Pretendard Variable', Pretendard, sans-serif;
-    word-break: keep-all;
+/* about-conC (작업 키워드 번호 목록) __________________________________________________________________________*/
+.about-conC ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
-.about-conC-left {
-    margin-bottom: 4rem;
+.about-conC li {
+    display: grid;
+    grid-template-columns: 2.5rem 1fr;
+    column-gap: 1rem;
+    padding: 1rem 0;
+    border-top: 1px solid var(--mono7);
 }
 
-.about-conC-left p {
-    margin: 0 0 2rem;
-    font-size: 20px;
+.about-conC li:last-child {
+    border-bottom: 1px solid var(--mono7);
+}
+
+.about-conC li span {
+    font-size: 13px;
     font-weight: 500;
-    line-height: 1.5;
+    color: var(--mono6);
 }
 
-.about-conC-left img {
+.about-conC li h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.3rem;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+}
+
+.about-conC li p {
+    grid-column: 2;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--mono5);
+}
+
+@media (min-width: 768px) {
+    /* PC: 번호 | 키워드 | 설명 한 줄 */
+    .about-conC li {
+        grid-template-columns: 4rem 16rem 1fr;
+        align-items: baseline;
+    }
+
+    .about-conC li h3 {
+        margin: 0;
+    }
+
+    .about-conC li p {
+        grid-column: auto;
+        font-size: 15px;
+    }
+}
+
+
+/* about-conD (스튜디오 사진 + 캡션) _______________________________________________________________*/
+.about-conD img {
     display: block;
     width: 100%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
 }
 
-.about-conC-year {
-    margin-bottom: 2rem;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid var(--mono7);
+.about-conD p {
+    margin: 0.5rem 0 0;
+    font-size: 12px;
+    color: var(--mono6);
 }
-
-.about-conC-year:last-child {
-    margin-bottom: 0;
-    padding-bottom: 0;
-    border-bottom: none;
-}
-
-.about-conC-year h3 {
-    margin: 0 0 1rem;
-    font-size: 2.8rem;
-    font-weight: 500;
-    line-height: 1;
-    letter-spacing: -0.03em;
-}
-
-.about-conC-year ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-.about-conC-year li {
-    display: flex;
-    gap: 1rem;
-    margin-bottom: 0.5rem;
-    font-size: 16px;
-    font-weight: 500;
-    line-height: 1.5;
-}
-
-.about-conC-year li:last-child {
-    margin-bottom: 0;
-}
-
-.about-conC-year li span {
-    flex-shrink: 0;
-    width: 3rem;
-    color: var(--mono5);
-}
-
-.about-conC-year li p {
-    margin: 0;
-}
-
 
 @media (min-width: 768px) {
-    .about-conC .container {
-        display: flex;
-        justify-content: space-between;
-        align-items: flex-start;
-    }
-
-    .about-conC-left {
-        position: sticky;
-        top: 40px;
-        width: 36%;
-        margin-bottom: 0;
-    }
-
-    /* 연혁 사진: 왼쪽 칸의 65%만 */
-    .about-conC-left img {
-        width: 65%;
-    }
-
-    .about-conC-left p {
-        margin-bottom: 3rem;
-        font-size: 24px;
-    }
-
-    .about-conC-right {
-        width: 55%;
-    }
-
-    .about-conC-year {
-        display: flex;
-        align-items: baseline;   
-        margin-bottom: 6rem;
-        padding-bottom: 0;
-        border-bottom: none;
-    }
-
-    .about-conC-year h3 {
-        flex-shrink: 0;
-        width: 30%;
-        margin-bottom: 0;
-        font-size: clamp(3rem, 4.4vw, 4.8rem);
-    }
-
-    .about-conC-year ul {
-        flex: 1;
-    }
-
-    .about-conC-year li {
-        gap: 3rem;
-        font-size: 19px;
-    }
-
-    .about-conC-year li span {
-        width: 3.5rem;
+    .about-conD img {
+        aspect-ratio: 21 / 9;
     }
 }
 
 
-/* about-conD (함께 작업한 브랜드 로고) __________________________________________________
+/* about-conE (연혁 표) __________________________________________________________________________*/
+.about-conE dl {
+    margin: 0;
+}
+
+.about-conE dl div {
+    display: grid;
+    grid-template-columns: 3.5rem 1fr;
+    column-gap: 1rem;
+    padding: 0.8rem 0;
+    border-top: 1px solid var(--mono7);
+}
+
+.about-conE dt {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.about-conE dd {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--mono3);
+}
+
+@media (min-width: 768px) {
+    /* PC: 2단 (왼쪽 2026~2020, 오른쪽 2019~2009) */
+    .about-conE dl {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-auto-flow: column;
+        grid-template-rows: repeat(5, auto);
+        column-gap: 3rem;
+    }
+
+    .about-conE dl div {
+        grid-template-columns: 5rem 1fr;
+    }
+
+    .about-conE dt,
+    .about-conE dd {
+        font-size: 15px;
+    }
+}
+
+
+/* about-conF (함께 작업한 브랜드 로고) __________________________________________________
    - PC 4칸 x 3줄 / 모바일 2칸
    - 로고 크기는 html의 style="--h: 2rem" 값으로 하나씩 맞춤 (가로로 긴 로고는 작게, 세로로 긴 로고는 크게)
    - 마우스 오버(PC): 칸이 회색이 되고 로고가 살짝 올라가며, 아래에 작품명 + 맨 아래에 분야가 나타남
 */
-.about-conD {
-    padding: 0 30px;
-    font-family: 'Neue Haas Grotesk Display Pro', sans-serif;
-}
-
-.about-conD-list {
+.about-conF-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     margin: 0;
@@ -877,7 +820,7 @@ footer .container {
     list-style: none;
 }
 
-.about-conD-list li {
+.about-conF-list li {
     position: relative;
     display: flex;
     align-items: center;
@@ -887,7 +830,7 @@ footer .container {
 }
 
 /* 로고 + 작품명 묶음 */
-.about-conD-logo {
+.about-conF-logo {
     position: relative;
     display: flex;
     justify-content: center;
@@ -895,7 +838,7 @@ footer .container {
     transition: transform 0.4s cubic-bezier(0.215, 0.61, 0.355, 1);
 }
 
-.about-conD-logo img {
+.about-conF-logo img {
     display: block;
     width: auto;
     height: calc(var(--h, 2rem) * 0.75);
@@ -904,7 +847,7 @@ footer .container {
 }
 
 /* 작품명 (오버 시 로고 아래에 나타남) */
-.about-conD-logo p {
+.about-conF-logo p {
     position: absolute;
     top: 100%;
     left: 0;
@@ -919,7 +862,7 @@ footer .container {
 }
 
 /* 분야 (오버 시 칸 맨 아래에 나타남) */
-.about-conD-list li > span {
+.about-conF-list li > span {
     position: absolute;
     left: 0;
     right: 0;
@@ -934,15 +877,15 @@ footer .container {
 }
 
 @media (min-width: 768px) {
-    .about-conD-list {
+    .about-conF-list {
         grid-template-columns: repeat(4, minmax(0, 1fr));
     }
 
-    .about-conD-list li {
+    .about-conF-list li {
         height: 12rem;
     }
 
-    .about-conD-logo img {
+    .about-conF-logo img {
         height: var(--h, 2rem);
         max-width: 75%;
     }
@@ -950,175 +893,190 @@ footer .container {
 
 /* 마우스가 있는 기기에서만 오버 효과 */
 @media (hover: hover) {
-    .about-conD-list li:hover {
+    .about-conF-list li:hover {
         background-color: #ececec;
     }
 
-    .about-conD-list li:hover .about-conD-logo {
+    .about-conF-list li:hover .about-conF-logo {
         transform: translateY(-0.75rem);
     }
 
-    .about-conD-list li:hover .about-conD-logo p,
-    .about-conD-list li:hover > span {
+    .about-conF-list li:hover .about-conF-logo p,
+    .about-conF-list li:hover > span {
         opacity: 1;
     }
 }
 
 
-/* about-conE__________________________________________________*/
-.about-conE-item {
-    margin-bottom: 4rem;
-    color: #434343;
-}
-
-.about-conE-item:last-child {
-    margin-bottom: 0;
-}
-
-.about-conE-text {
-    margin-bottom: 2rem;
-    padding: 0 30px;
-}
-
-.about-conE-text span {
-    display: block;
-    margin-bottom: 1rem;
-    font-family: 'Neue Haas Grotesk Display Pro', sans-serif;
-    font-size: 16px;
-    letter-spacing: -0.01em;
-    color: var(--mono6);
-}
-
-.about-conE-text p {
-    max-width: calc(100% - 2rem);
-    margin: 0;
-    font-family: 'Neue Haas Grotesk Display Pro', 'Pretendard Variable', Pretendard, sans-serif;
-    font-size: 1.2rem;
-    font-weight: 500;
-    line-height: 1.35;
-    letter-spacing: -0.02em;
-    word-break: keep-all;
-}
-
-.about-conE-slide .swiper-slide {
-    width: 96vw;
-}
-
-.about-conE-slide img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    user-select: none;
-    -webkit-user-drag: none;
-}
-
-/* 커서 */
-.about-conE-cursor {
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 50;
+/* about-conG (VIEW WORKS 링크) _______________________________________________________________*/
+.about-conG {
     display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    width: 56px;
-    height: 56px;
-    border: 1px solid rgba(67, 67, 67, 0.2);
-    border-radius: 50%;
-    background-color: #fff;
-    box-shadow: 0 0 0 3px #fff;
-    color: #000;
-    pointer-events: none;
-    opacity: 0;
-    transform: translate(-50%, -50%) scale(0.1);
-    transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.19, 1, 0.22, 1);
 }
 
-.about-conE-cursor svg {
-    width: 12px;
+.about-conG a {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--mono1);
+    text-decoration: none;
+    border-bottom: 1px solid var(--mono1);
+    padding-bottom: 2px;
 }
 
-.about-conE.is-hover .about-conE-cursor {
-    opacity: 1;
-    transform: translate(-50%, -50%) scale(1);
-}
-
-.about-conE.is-drag .about-conE-cursor {
-    transform: translate(-50%, -50%) scale(0.8);
-}
-
-/* 커스텀 커서는 마우스가 있는 기기에서만 */
-.about-conA-cursor,
-.about-conE-cursor {
-    display: none;
-}
-
-@media (hover: hover) and (pointer: fine) {
-    .about-conA-cursor {
-        display: block;
-    }
-
-    .about-conE-cursor {
-        display: flex;
-    }
-
-    .about-conA-video,
-    .about-conE-slide {
-        cursor: none;
-    }
+.about-conG a:hover {
+    color: var(--mono5);
+    border-color: var(--mono5);
 }
 
 @media (min-width: 768px) {
-    .about-conE-item {
-        margin-bottom: 6rem;
-    }
-
-    .about-conE-item:last-child {
-        margin-bottom: 0;
-    }
-
-    .about-conE-text {
-        margin-bottom: 3rem;
-    }
-
-    .about-conE-text p {
-        max-width: 50%;
-        font-size: 1.4rem;
-    }
-
-    .about-conE-slide .swiper-slide {
-        width: 46vw;
-    }
-}
-
-@media (min-width: 1280px) {
-    .about-conE-text p {
-        max-width: 33%;
+    /* PC: 오른쪽 끝에 */
+    .about-conG {
+        justify-content: flex-end;
     }
 }
 
 
-/* about-conF (VIEW MORE) _______________________________________________________________________________*/
-.about-conF {
-    padding: 0 30px;
+/* about 인터랙션 (GDWEB 선정작 참고: 스튜디오 파티클 · 스튜디오 제이티) _______________________________
+   - 등장 효과는 js/about.js 가 화면에 들어온 요소에 is-in 을 붙이면 아래 규칙대로 움직임
+   - 전부 짧고 조용하게 (0.6~1s), 한 번만 실행
+*/
+
+/* 1) 인트로 문장: 단어가 아래에서 하나씩 올라옴 */
+.about-conA h2 .about-word {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: top;
 }
 
-.about-conF .viewmore {
-    margin: 0;
+.about-conA h2 .about-word > span {
+    display: inline-block;
+    transform: translateY(105%);
+    transition: transform 0.8s cubic-bezier(0.215, 0.61, 0.355, 1);
 }
 
-.about-conF .viewmore a {
-    color: var(--mono1);
-    border-color: var(--mono1);
+.about-conA h2.is-in .about-word > span {
+    transform: translateY(0);
 }
 
-.about-conF .viewmore a:hover {
-    background-color: var(--mono1);
-    color: var(--mono8);
+/* 2) 공통: 아래에서 살짝 올라오며 나타남 */
+.has-motion .about-conB-right[data-reveal],
+.has-motion .about-conC ol[data-reveal] li,
+.has-motion .about-conE dl[data-reveal] > div,
+.has-motion .about-conF-list[data-reveal] li,
+.has-motion .about-conG[data-reveal] {
+    opacity: 0;
+    transform: translateY(1.5rem);
+    transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.215, 0.61, 0.355, 1);
 }
 
+.has-motion .about-conB-right[data-reveal].is-in,
+.has-motion .about-conC ol[data-reveal].is-in li,
+.has-motion .about-conE dl[data-reveal].is-in > div,
+.has-motion .about-conF-list[data-reveal].is-in li,
+.has-motion .about-conG[data-reveal].is-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 목록은 한 줄씩 차례로 */
+.has-motion .about-conB-right[data-reveal].is-in { transition-delay: 0.2s; }
+.has-motion .about-conC ol[data-reveal] li:nth-child(2) { transition-delay: 0.12s; }
+.has-motion .about-conC ol[data-reveal] li:nth-child(3) { transition-delay: 0.24s; }
+.has-motion .about-conE dl[data-reveal] > div:nth-child(2) { transition-delay: 0.06s; }
+.has-motion .about-conE dl[data-reveal] > div:nth-child(3) { transition-delay: 0.12s; }
+.has-motion .about-conE dl[data-reveal] > div:nth-child(4) { transition-delay: 0.18s; }
+.has-motion .about-conE dl[data-reveal] > div:nth-child(5) { transition-delay: 0.24s; }
+.has-motion .about-conE dl[data-reveal] > div:nth-child(6) { transition-delay: 0.30s; }
+.has-motion .about-conE dl[data-reveal] > div:nth-child(7) { transition-delay: 0.36s; }
+.has-motion .about-conE dl[data-reveal] > div:nth-child(8) { transition-delay: 0.42s; }
+.has-motion .about-conE dl[data-reveal] > div:nth-child(9) { transition-delay: 0.48s; }
+.has-motion .about-conE dl[data-reveal] > div:nth-child(10) { transition-delay: 0.54s; }
+.has-motion .about-conF-list[data-reveal] li:nth-child(4n+2) { transition-delay: 0.08s; }
+.has-motion .about-conF-list[data-reveal] li:nth-child(4n+3) { transition-delay: 0.16s; }
+.has-motion .about-conF-list[data-reveal] li:nth-child(4n+4) { transition-delay: 0.24s; }
+
+/* 3) 사진: 아래에서 위로 걷히듯 열림 (인물 사진 · 스튜디오 사진) */
+.has-motion .about-conB-left[data-reveal] img,
+.has-motion .about-conD[data-reveal] img {
+    clip-path: inset(100% 0 0 0);
+    transition: clip-path 1.1s cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.has-motion .about-conB-left[data-reveal].is-in img,
+.has-motion .about-conD[data-reveal].is-in img {
+    clip-path: inset(0 0 0 0);
+}
+
+/* 스튜디오 사진은 열리면서 살짝 줌 아웃 */
+.about-conD {
+    overflow: hidden;
+}
+
+.has-motion .about-conD[data-reveal] img {
+    transform: scale(1.08);
+    transition: clip-path 1.1s cubic-bezier(0.76, 0, 0.24, 1), transform 1.6s cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+
+.has-motion .about-conD[data-reveal].is-in img {
+    transform: scale(1);
+}
+
+/* 4) 마우스 오버 (PC) */
+@media (hover: hover) {
+    /* 작업 방식: 번호가 마젠타, 키워드가 오른쪽으로 살짝 */
+    .about-conC li span,
+    .about-conC li h3 {
+        transition: color 0.3s ease, transform 0.4s cubic-bezier(0.215, 0.61, 0.355, 1);
+    }
+
+    .about-conC li:hover span {
+        color: var(--pink);
+    }
+
+    .about-conC li:hover h3 {
+        transform: translateX(0.5rem);
+    }
+
+    /* 연혁: 줄 배경이 연해지고 연도가 마젠타 */
+    .about-conE dl > div {
+        transition: background-color 0.3s ease;
+    }
+
+    .about-conE dt {
+        transition: color 0.3s ease;
+    }
+
+    .about-conE dl > div:hover {
+        background-color: var(--mono8);
+    }
+
+    .about-conE dl > div:hover dt {
+        color: var(--pink);
+    }
+
+    /* VIEW WORKS: 화살표가 오른쪽으로 */
+    .about-conG a span {
+        display: inline-block;
+        transition: transform 0.3s ease;
+    }
+
+    .about-conG a:hover span {
+        transform: translateX(0.3rem);
+    }
+}
+
+/* 움직임을 줄이도록 설정한 사용자는 바로 보이게 */
+@media (prefers-reduced-motion: reduce) {
+    .about-conA h2 .about-word > span,
+    [data-reveal],
+    [data-reveal] li,
+    [data-reveal] > div,
+    [data-reveal] img {
+        transform: none !important;
+        opacity: 1 !important;
+        clip-path: none !important;
+        transition: none !important;
+    }
+}
 
 
 /* works ____________________________________________________________________________________________________________________________________________________
@@ -1644,4 +1602,38 @@ html.is-arriving .detail-conA-right,
 html.is-arriving .detail-conB,
 html.is-arriving footer {
     animation: page-fade-in 0.6s ease 0.1s both;
+}
+
+
+
+
+/* proposal (기획안 영상) ______________________________________________________________________________________________________
+   - PPT를 MP4로 내보낸 영상을 images/pptx.mp4 로 넣으면 자동재생 (음소거)
+   - 모바일: 좌우 여백 30px, 화면 폭 가득 / PC: 가운데 최대 1500px
+*/
+.proposal-conA {
+    margin-bottom: 4rem;
+    padding: 2rem 30px 0;
+    background-color: #fff;
+}
+
+.proposal-conA video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto 16 / 9; /* 영상이 오기 전에도 16:9 자리를 잡아 둠 */
+    background-color: var(--mono8);
+}
+
+@media (min-width: 768px) {
+    .proposal-conA {
+        margin-bottom: 6rem;
+        padding-top: 3rem;
+    }
+
+    .proposal-conA .container {
+        max-width: 1500px;
+        margin-left: auto;
+        margin-right: auto;
+    }
 }
